@@ -4,14 +4,19 @@ Frontend developer in Cairo. I build responsive interfaces with HTML, CSS and Ja
 
 **What I work with:** HTML5 · CSS3 (Flexbox, Grid, media queries) · JavaScript (DOM, fetch, CRUD) · Git and GitHub
 
-**Live projects**
+**Projects**
 
-- [CraftCorner](https://bassmalaelsayed55-commits.github.io/CraftCorner/): e-commerce storefront for handmade art
-- [TeamFlow](https://bassmalaelsayed55-commits.github.io/TeamFlow/): landing page for a project management product
-- [Food Lover](https://bassmalaelsayed55-commits.github.io/Foodie-Palace/): restaurant site with menu, offers and gallery
-- [Family Bakery](https://bassmalaelsayed55-commits.github.io/Bakery/): bakery landing page
-- [Recipe Finder](https://bassmalaelsayed55-commits.github.io/Api-1/): searches a public recipe API
-- [Currency Converter](https://bassmalaelsayed55-commits.github.io/Api-2/): live exchange rates
+- **CraftCorner**, e-commerce storefront for handmade art: product grid with discount badges, a countdown hero and new-arrival collections. HTML, CSS. [Live](https://bassmalaelsayed55-commits.github.io/CraftCorner/) · [Code](https://github.com/bassmalaelsayed55-commits/CraftCorner)
+- **TeamFlow**, dark landing page for a project management product: stat counters, feature and integration cards, three pricing plans. HTML, CSS Grid. [Live](https://bassmalaelsayed55-commits.github.io/TeamFlow/) · [Code](https://github.com/bassmalaelsayed55-commits/TeamFlow)
+- **Food Lover**, restaurant site with a menu split into four courses, offers and a food gallery. HTML, CSS. [Live](https://bassmalaelsayed55-commits.github.io/Foodie-Palace/) · [Code](https://github.com/bassmalaelsayed55-commits/Foodie-Palace)
+- **Revolving Restaurant**, restaurant page that alternates text and food photography down the page. HTML, CSS. [Live](https://bassmalaelsayed55-commits.github.io/Taste-Gallery/) · [Code](https://github.com/bassmalaelsayed55-commits/Taste-Gallery)
+- **Family Bakery**, bakery landing page: hero, who-we-are, product grid and contact section, responsive with media queries. HTML, CSS. [Live](https://bassmalaelsayed55-commits.github.io/Bakery/) · [Code](https://github.com/bassmalaelsayed55-commits/Bakery)
+- **Recipe Finder**, searches a public recipe API and builds the results into cards. JavaScript, fetch. [Live](https://bassmalaelsayed55-commits.github.io/Api-1/) · [Code](https://github.com/bassmalaelsayed55-commits/Api-1)
+- **Currency Converter**, converts between currencies with live rates from the Frankfurter API. JavaScript, fetch. [Live](https://bassmalaelsayed55-commits.github.io/Api-2/) · [Code](https://github.com/bassmalaelsayed55-commits/Api-2)
+- **Books CRUD**, create, read, update and delete records in a book list. JavaScript, DOM. [Live](https://bassmalaelsayed55-commits.github.io/cruds-4/) · [Code](https://github.com/bassmalaelsayed55-commits/cruds-4)
+- **Login Form**, a login card built entirely in JavaScript, with no HTML markup in the page. DOM. [Live](https://bassmalaelsayed55-commits.github.io/Dom-1/) · [Code](https://github.com/bassmalaelsayed55-commits/Dom-1)
+- **Image Slider**, builds image cards from a data array into the page. DOM. [Live](https://bassmalaelsayed55-commits.github.io/Dom-2/) · [Code](https://github.com/bassmalaelsayed55-commits/Dom-2)
+- **Registration Form**, multi-field form with radio buttons and a dropdown, laid out and styled with CSS. HTML, CSS. [Live](https://bassmalaelsayed55-commits.github.io/Form/) · [Code](https://github.com/bassmalaelsayed55-commits/Form)
 
 **Currently:** looking for a junior frontend role in Cairo or remote.
 
